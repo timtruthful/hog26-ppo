@@ -1,0 +1,7 @@
+# crforge, the game tables and training runs are never part of this repository
+crforge/
+crforge-tb/
+.crforge/
+runs/
+.venv/
+__pycache__/
